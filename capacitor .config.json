@@ -1,0 +1,8 @@
+{
+  "appId": "com.kwinmoe07.videoeditorpro",
+  "appName": "Video Editor Pro",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
